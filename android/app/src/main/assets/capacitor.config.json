@@ -1,0 +1,10 @@
+{
+	"appId": "dz.gym.register",
+	"appName": "Gym",
+	"webDir": "dist",
+	"plugins": {
+		"CapacitorSQLite": {
+			"androidIsEncryption": false
+		}
+	}
+}
